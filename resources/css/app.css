@@ -768,7 +768,7 @@ input {
 }
 
 .shopping-list-card {
-    width: min(100%, 360px);
+    width: min(100%, 400px);
     margin: 0 auto;
     padding: 30px 24px 25px;
     border: 1px solid rgba(38, 57, 31, 0.07);
